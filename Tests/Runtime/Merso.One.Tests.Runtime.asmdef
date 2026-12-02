@@ -1,0 +1,27 @@
+{
+  "name": "Merso.One.Tests.Runtime",
+  "rootNamespace": "Merso.One.Tests",
+  "references": [
+    "Merso.One.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.modules.physics",
+      "expression": "[0.0.0,99.0.0]",
+      "define": "MERSO_PHYSICS"
+    }
+  ],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

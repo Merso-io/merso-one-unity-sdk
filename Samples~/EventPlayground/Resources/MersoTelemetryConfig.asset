@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c44b790a793f71418e547277f2ab65b, type: 3}
+  m_Name: MersoTelemetryConfig
+  m_EditorClassIdentifier: 
+  environments:
+  - name: Dev
+    baseUrlOverride: 
+    apiKey: 
+  - name: Prod
+    baseUrlOverride: 
+    apiKey: 
+  activeEnvironment: Dev
+  enabled: 1
+  batchSize: 50
+  flushIntervalSec: 10
+  maxQueueSize: 1000
+  requestTimeoutSec: 10
+  strictValidation: 1
+  logLevel: 2

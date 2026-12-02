@@ -1,0 +1,33 @@
+{
+  "name": "Merso.One.Runtime",
+  "rootNamespace": "Merso.One",
+  "references": [
+    "Unity.Nuget.Newtonsoft.Json",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.unity.modules.physics",
+      "expression": "[0.0.0,99.0.0]",
+      "define": "MERSO_PHYSICS"
+    },
+    {
+      "name": "com.unity.modules.physics2d",
+      "expression": "[0.0.0,99.0.0]",
+      "define": "MERSO_PHYSICS2D"
+    },
+    {
+      "name": "com.unity.ugui",
+      "expression": "[0.0.0,99.0.0]",
+      "define": "MERSO_UGUI"
+    }
+  ],
+  "noEngineReferences": false
+}

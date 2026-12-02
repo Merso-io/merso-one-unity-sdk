@@ -1,0 +1,24 @@
+{
+  "name": "Merso.One.Tests.Editor",
+  "rootNamespace": "Merso.One.Tests",
+  "references": [
+    "Merso.One.Runtime",
+    "Merso.One.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

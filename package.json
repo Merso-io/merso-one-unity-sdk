@@ -1,0 +1,39 @@
+{
+  "name": "com.merso.one",
+  "displayName": "Merso One",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "unityRelease": "62f2",
+  "description": "Merso One telemetry SDK for Unity. Sends events to the Merso telemetry engine.",
+  "author": {
+    "name": "Merso",
+    "url": "https://merso.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Merso-io/merso-one-unity-sdk.git"
+  },
+  "documentationUrl": "https://github.com/Merso-io/merso-one-unity-sdk/blob/main/README.md",
+  "changelogUrl": "https://github.com/Merso-io/merso-one-unity-sdk/blob/main/CHANGELOG.md",
+  "keywords": [
+    "telemetry",
+    "analytics",
+    "merso"
+  ],
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.textmeshpro": "3.0.7"
+  },
+  "samples": [
+    {
+      "displayName": "Basic Integration",
+      "description": "Two scenes that send LevelFailed, PurchaseUIShown and PurchaseCompleted: one wired in the Inspector and one using the typed API.",
+      "path": "Samples~/BasicIntegration"
+    },
+    {
+      "displayName": "Event Playground",
+      "description": "Two scenes for trying events: catalog events, or free-form ones with your own name and fields. They show the JSON, local flags and the server response.",
+      "path": "Samples~/EventPlayground"
+    }
+  ]
+}
