@@ -35,8 +35,10 @@ If you also import the **Basic Integration** sample, both ship a `Resources/Mers
 
 That `Resources` folder is included in the build of the project that imports the sample. Before you ship the game, replace the asset with your project's or delete the sample's.
 
-## TextMeshPro
+## TextMeshPro (required)
 
-Text uses the Inter font included in `Shared/Fonts` (OFL license, see `OFL.txt`).
+The UI uses TextMesh Pro with the `Inter SDF` font from `Shared/Fonts` (OFL license, see `OFL.txt`). The shader that draws it (`TextMeshPro/Mobile/Distance Field`) comes with the **TMP Essential Resources**, so import them before you open the scenes:
 
-If opening the scene asks you to **Import TMP Essential Resources**, press Import once.
+**Window → TextMeshPro → Import TMP Essential Resources**, then press **Import**.
+
+Without them the text renders pink or not at all, and the console shows `Inter SDF Material doesn't have _Stencil property`. When the samples are imported and the resources are missing, the SDK asks you to import them. **Tools → Merso → Check TMP Essentials** runs the same check at any time.

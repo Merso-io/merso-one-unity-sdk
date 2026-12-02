@@ -23,8 +23,10 @@ To see `Accepted`, paste the Dev environment API key into that asset. Do not com
 
 That `Resources` folder is included in the build of the project that imports the sample. Before you ship the game, replace the asset with your project's or delete the sample's so the demo config is not packaged.
 
-## TextMeshPro
+## TextMeshPro (required)
 
-Text uses the Inter font included in `Shared/Fonts` (OFL license, see `OFL.txt`). You do not need TMP Essentials' LiberationSans to read the UI.
+The UI uses TextMesh Pro with the `Inter SDF` font from `Shared/Fonts` (OFL license, see `OFL.txt`). The shader that draws it (`TextMeshPro/Mobile/Distance Field`) comes with the **TMP Essential Resources**, so import them before you open the scenes:
 
-If opening the scene asks you to **Import TMP Essential Resources**, press Import once. That is the first-time prompt when a project uses TextMeshPro.
+**Window → TextMeshPro → Import TMP Essential Resources**, then press **Import**.
+
+Without them the text renders pink or not at all, and the console shows `Inter SDF Material doesn't have _Stencil property`. When the samples are imported and the resources are missing, the SDK asks you to import them. **Tools → Merso → Check TMP Essentials** runs the same check at any time.

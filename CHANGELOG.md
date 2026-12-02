@@ -8,6 +8,16 @@ and the package uses [Semantic Versioning](https://semver.org/):
 
 ## [Unreleased]
 
+### Added
+
+- **TMP Essentials check**: when the samples are imported and the TextMeshPro Essential Resources are
+  missing, the Editor asks to import them. **Tools → Merso → Check TMP Essentials** runs the check on demand.
+
+### Fixed
+
+- Samples: the TextMeshPro Essential Resources are required, not optional. Without them the Inter SDF
+  material loses its shader and the console logs `Material doesn't have _Stencil property`.
+
 ## [1.0.0] - 2026-11-27
 
 First stable release. Installable with `Add package from git URL` using the tag `v1.0.0`

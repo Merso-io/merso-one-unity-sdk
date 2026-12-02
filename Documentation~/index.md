@@ -59,6 +59,18 @@ Facade `MersoTelemetry` (namespace `Merso.One`):
 Under **Add Component → Merso**: `Session Tracker`, `Event Emitter`, `Event Trigger`, `Telemetry Events`.
 **Window → Merso → Event Debugger** shows sends in real time.
 
+## Samples
+
+Two samples, imported from **Package Manager → Merso One → Samples**:
+
+- **Basic Integration**: `InspectorDemo` (components wired in the Inspector) and `CodeApiDemo` (typed API).
+- **Event Playground**: `EventPlayground` (catalog events) and `CustomEventPlayground` (free-form events).
+
+Both need the **TMP Essential Resources** (**Window → TextMeshPro → Import TMP Essential Resources**).
+Without them the text renders pink or not at all, and the console shows
+`Inter SDF Material doesn't have _Stencil property`. When the samples are imported and the resources are
+missing, the Editor prompts you to import them. **Tools → Merso → Check TMP Essentials** runs the check again.
+
 ## `mapping_status` and delivery
 
 - `mapping_status` (server): `mapped`, `unmapped`, `invalid` (with `validation_errors`).

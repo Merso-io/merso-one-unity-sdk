@@ -91,6 +91,20 @@ Under **Add Component → Merso**:
 **Window → Merso → Event Debugger** shows each event in real time, its delivery, its
 `mapping_status`, the JSON envelope and the server response.
 
+## Samples
+
+Import them in **Window → Package Manager → Merso One → Samples**:
+
+- **Basic Integration**: `InspectorDemo` (components wired in the Inspector) and `CodeApiDemo` (typed API).
+- **Event Playground**: `EventPlayground` (catalog events) and `CustomEventPlayground` (free-form events).
+
+Before you open them, import the **TMP Essential Resources** with **Window → TextMeshPro → Import TMP Essential Resources**.
+The samples use TextMesh Pro with a shader that comes in that package. If they are missing, the Editor prompts you
+to import them; **Tools → Merso → Check TMP Essentials** runs the check again.
+
+To switch between scenes from the header chip, add `InspectorDemo`, `CodeApiDemo`, `EventPlayground` and
+`CustomEventPlayground` to **File → Build Settings**.
+
 ## How to read `mapping_status`
 
 The server answers, per event, with a `mapping_status`:
@@ -122,6 +136,8 @@ come back `unmapped` or `invalid`: it was accepted and stored, but it did not ma
 - **`403 Forbidden`.** The key is not allowed for that project or route (one key per project).
 - **`invalid` events.** A required field is missing or a value does not validate. Open the Event Debugger,
   select the row and read `validation_errors`.
+- **Console: `Inter SDF Material doesn't have _Stencil property`, or sample text renders pink.** The TMP Essential
+  Resources are missing. Import them with **Window → TextMeshPro → Import TMP Essential Resources** (see [Samples](#samples)).
 - **The event shows up as `unmapped`.** The name or a field is not in the catalog. If it should count,
   update `catalog.json` and regenerate (see below).
 

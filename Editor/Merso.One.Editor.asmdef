@@ -4,6 +4,8 @@
   "references": [
     "Merso.One.Runtime",
     "Unity.Nuget.Newtonsoft.Json",
+    "Unity.TextMeshPro",
+    "Unity.TextMeshPro.Editor",
     "UnityEngine.UI"
   ],
   "includePlatforms": [
